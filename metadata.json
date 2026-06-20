@@ -1,0 +1,6 @@
+{
+  "name": "Tiny Learners",
+  "description": "An interactive, toddler-centric educational app for learning healthy hygiene routines through play.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
